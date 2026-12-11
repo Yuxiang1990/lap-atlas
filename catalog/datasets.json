@@ -1,0 +1,4223 @@
+[
+  {
+    "id": "cholec80",
+    "name": "Cholec80",
+    "subtitle": "手术工作流的经典基准",
+    "year": 2016,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · University of Strasbourg",
+    "scope": "public",
+    "videoCount": 80,
+    "description": "由 13 位外科医生完成的 80 例腹腔镜胆囊切除手术，提供连续手术阶段与器械出现标注。适合工作流识别和器械存在性检测。",
+    "capabilities": ["phase", "tool"],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "器械类型",
+        "value": 7,
+        "unit": "类"
+      }
+    ],
+    "taxonomy": {
+      "phase": [
+        "Preparation",
+        "CalotTriangleDissection",
+        "ClippingCutting",
+        "GallbladderDissection",
+        "GallbladderPackaging",
+        "CleaningCoagulation",
+        "GallbladderRetraction"
+      ],
+      "tool": [
+        "Grasper",
+        "Bipolar",
+        "Hook",
+        "Scissors",
+        "Clipper",
+        "Irrigator",
+        "SpecimenBag"
+      ]
+    },
+    "sampling": "视频与阶段 25 fps；器械出现标注 1 fps",
+    "access": "CC BY-NC-SA 4.0 · 官方下载",
+    "notes": [
+      "未提供独立的出血、缝合等时间点事件标注；阶段 CleaningCoagulation 不等于独立凝血事件。",
+      "与 CholecT50、M2CAI 等数据集存在视频重叠，不能简单相加为独立病例总数。",
+      "类别数表示标签词表规模，不代表已标注帧数或事件条数。"
+    ],
+    "sources": [
+      {
+        "label": "CAMMA 官方数据集介绍",
+        "url": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#358774",
+    "abbr": "C80",
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "80 例完整手术",
+        "sampling": "25 fps",
+        "temporal": "逐帧阶段 / 连续区间",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "CleaningCoagulation、ClippingCutting 是阶段；阶段段数与逐帧标签数不能混计。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "80 例",
+        "sampling": "1 fps",
+        "temporal": "器械存在性多标签",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "至少半个器械尖端可见才记为存在；不推断连续使用动作。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "cholect50",
+    "name": "CholecT50",
+    "subtitle": "细粒度手术动作三元组",
+    "year": 2023,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · IHU Strasbourg",
+    "scope": "public",
+    "videoCount": 50,
+    "description": "以〈器械、动作、目标〉描述细粒度手术活动，包含 100 个三元组类别，同时提供手术阶段标签；5 个视频另有器械尖端边界框。",
+    "capabilities": ["phase", "tool", "action", "box"],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "动作三元组",
+        "value": 100,
+        "unit": "类"
+      },
+      {
+        "label": "器械类型",
+        "value": 6,
+        "unit": "类"
+      },
+      {
+        "label": "动作类别",
+        "value": 10,
+        "unit": "类"
+      },
+      {
+        "label": "目标类别",
+        "value": 15,
+        "unit": "类"
+      },
+      {
+        "label": "含边界框视频",
+        "value": 5,
+        "unit": "例"
+      },
+      {
+        "label": "阶段标注帧（官方约数）",
+        "value": "100.9K",
+        "unit": "帧"
+      },
+      {
+        "label": "三元组实例（官方约数）",
+        "value": "151.0K",
+        "unit": "个"
+      },
+      {
+        "label": "器械框实例（官方约数）",
+        "value": "13.0K",
+        "unit": "个"
+      }
+    ],
+    "taxonomy": {
+      "phase": [
+        "preparation",
+        "carlot-triangle-dissection",
+        "clipping-and-cutting",
+        "gallbladder-dissection",
+        "gallbladder-packaging",
+        "cleaning-and-coagulation",
+        "gallbladder-extraction"
+      ],
+      "tool": [
+        "grasper",
+        "bipolar",
+        "hook",
+        "scissors",
+        "clipper",
+        "irrigator"
+      ],
+      "action": [
+        "grasper,dissect,cystic_plate",
+        "grasper,dissect,gallbladder",
+        "grasper,dissect,omentum",
+        "grasper,grasp,cystic_artery",
+        "grasper,grasp,cystic_duct",
+        "grasper,grasp,cystic_pedicle",
+        "grasper,grasp,cystic_plate",
+        "grasper,grasp,gallbladder",
+        "grasper,grasp,gut",
+        "grasper,grasp,liver",
+        "grasper,grasp,omentum",
+        "grasper,grasp,peritoneum",
+        "grasper,grasp,specimen_bag",
+        "grasper,pack,gallbladder",
+        "grasper,retract,cystic_duct",
+        "grasper,retract,cystic_pedicle",
+        "grasper,retract,cystic_plate",
+        "grasper,retract,gallbladder",
+        "grasper,retract,gut",
+        "grasper,retract,liver",
+        "grasper,retract,omentum",
+        "grasper,retract,peritoneum",
+        "bipolar,coagulate,abdominal_wall_cavity",
+        "bipolar,coagulate,blood_vessel",
+        "bipolar,coagulate,cystic_artery",
+        "bipolar,coagulate,cystic_duct",
+        "bipolar,coagulate,cystic_pedicle",
+        "bipolar,coagulate,cystic_plate",
+        "bipolar,coagulate,gallbladder",
+        "bipolar,coagulate,liver",
+        "bipolar,coagulate,omentum",
+        "bipolar,coagulate,peritoneum",
+        "bipolar,dissect,adhesion",
+        "bipolar,dissect,cystic_artery",
+        "bipolar,dissect,cystic_duct",
+        "bipolar,dissect,cystic_plate",
+        "bipolar,dissect,gallbladder",
+        "bipolar,dissect,omentum",
+        "bipolar,grasp,cystic_plate",
+        "bipolar,grasp,liver",
+        "bipolar,grasp,specimen_bag",
+        "bipolar,retract,cystic_duct",
+        "bipolar,retract,cystic_pedicle",
+        "bipolar,retract,gallbladder",
+        "bipolar,retract,liver",
+        "bipolar,retract,omentum",
+        "hook,coagulate,blood_vessel",
+        "hook,coagulate,cystic_artery",
+        "hook,coagulate,cystic_duct",
+        "hook,coagulate,cystic_pedicle",
+        "hook,coagulate,cystic_plate",
+        "hook,coagulate,gallbladder",
+        "hook,coagulate,liver",
+        "hook,coagulate,omentum",
+        "hook,cut,blood_vessel",
+        "hook,cut,peritoneum",
+        "hook,dissect,blood_vessel",
+        "hook,dissect,cystic_artery",
+        "hook,dissect,cystic_duct",
+        "hook,dissect,cystic_plate",
+        "hook,dissect,gallbladder",
+        "hook,dissect,omentum",
+        "hook,dissect,peritoneum",
+        "hook,retract,gallbladder",
+        "hook,retract,liver",
+        "scissors,coagulate,omentum",
+        "scissors,cut,adhesion",
+        "scissors,cut,blood_vessel",
+        "scissors,cut,cystic_artery",
+        "scissors,cut,cystic_duct",
+        "scissors,cut,cystic_plate",
+        "scissors,cut,liver",
+        "scissors,cut,omentum",
+        "scissors,cut,peritoneum",
+        "scissors,dissect,cystic_plate",
+        "scissors,dissect,gallbladder",
+        "scissors,dissect,omentum",
+        "clipper,clip,blood_vessel",
+        "clipper,clip,cystic_artery",
+        "clipper,clip,cystic_duct",
+        "clipper,clip,cystic_pedicle",
+        "clipper,clip,cystic_plate",
+        "irrigator,aspirate,fluid",
+        "irrigator,dissect,cystic_duct",
+        "irrigator,dissect,cystic_pedicle",
+        "irrigator,dissect,cystic_plate",
+        "irrigator,dissect,gallbladder",
+        "irrigator,dissect,omentum",
+        "irrigator,irrigate,abdominal_wall_cavity",
+        "irrigator,irrigate,cystic_pedicle",
+        "irrigator,irrigate,liver",
+        "irrigator,retract,gallbladder",
+        "irrigator,retract,liver",
+        "irrigator,retract,omentum",
+        "grasper,null_verb,null_target",
+        "bipolar,null_verb,null_target",
+        "hook,null_verb,null_target",
+        "scissors,null_verb,null_target",
+        "clipper,null_verb,null_target",
+        "irrigator,null_verb,null_target"
+      ],
+      "verb": [
+        "grasp",
+        "retract",
+        "dissect",
+        "coagulate",
+        "clip",
+        "cut",
+        "aspirate",
+        "irrigate",
+        "pack",
+        "null_verb"
+      ],
+      "target": [
+        "gallbladder",
+        "cystic_plate",
+        "cystic_duct",
+        "cystic_artery",
+        "cystic_pedicle",
+        "blood_vessel",
+        "fluid",
+        "abdominal_wall_cavity",
+        "liver",
+        "adhesion",
+        "omentum",
+        "peritoneum",
+        "gut",
+        "specimen_bag",
+        "null_target"
+      ],
+      "box": ["grasper", "bipolar", "hook", "scissors", "clipper", "irrigator"]
+    },
+    "sampling": "图像、阶段与动作三元组标注均为 1 fps；一帧可有多个三元组实例。",
+    "access": "CC BY-NC-SA 4.0 · 官方下载",
+    "notes": [
+      "50 个视频中，45 个来自 Cholec80，5 个来自内部 Cholec120。",
+      "CholecT45 是 CholecT50 的子集；训练和评估需核对官方划分。",
+      "动作三元组不等同于不良事件记录；未在此目录推断出血事件数量。",
+      "本目录年份为完整 CholecT50 的公开发布年份。",
+      "官方统计约 100.9K 个采样帧、151.0K 个三元组实例；各分量的实例对应同一批三元组，不能重复相加。阶段与三元组逐帧存于 labels/VIDxx.json，网站当前展示词表与官方统计，尚未载入这些逐帧记录。",
+      "词表逐项核对官方 Challenge Validation 发布包的 categories；保留原始拼写 carlot-triangle-dissection。动作和目标是三元组分量，含 null_verb / null_target 占位类别。"
+    ],
+    "sources": [
+      {
+        "label": "CholecT50 官方仓库",
+        "url": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "label": "CAMMA 官方介绍",
+        "url": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "label": "官方数据加载器 · 类别向量维度",
+        "url": "https://github.com/CAMMA-public/cholect50/blob/master/dataloader_pth.py"
+      },
+      {
+        "label": "官方发布统计 · 7 阶段与实例数量",
+        "url": "https://github.com/CAMMA-public/cholect50/blob/master/docs/README-Downloads.md"
+      },
+      {
+        "label": "官方标注格式 · 阶段与三元组",
+        "url": "https://github.com/CAMMA-public/cholect50/blob/master/docs/README-Format.md"
+      },
+      {
+        "label": "官方验证集 · categories 原始词表",
+        "url": "https://github.com/CAMMA-public/cholect50/blob/master/docs/README-Downloads.md#cholect50-challenge-validation-set"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#6c80af",
+    "abbr": "T50",
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "50 例",
+        "sampling": "1 fps",
+        "temporal": "逐帧阶段",
+        "volume": [
+          {
+            "value": "100.9K",
+            "unit": "帧（官方约数）",
+            "label": "阶段标注帧"
+          }
+        ],
+        "note": "",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "action",
+        "status": "provided",
+        "classes": 100,
+        "coverage": "50 例；6 器械 × 10 动作 × 15 目标中的有效组合",
+        "sampling": "1 fps",
+        "temporal": "逐帧多实例三元组",
+        "volume": [
+          {
+            "value": "151.0K",
+            "unit": "个（官方约数）",
+            "label": "三元组实例"
+          }
+        ],
+        "note": "电凝、夹闭、切断等通过三元组动词描述；不等同于 IAE 起止事件。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 6,
+        "coverage": "50 例",
+        "sampling": "1 fps",
+        "temporal": "逐帧器械分量",
+        "volume": [
+          {
+            "value": "151.0K",
+            "unit": "个（官方约数）",
+            "label": "器械分量实例"
+          }
+        ],
+        "note": "与三元组分量是同一批实例，不能重复相加。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "box",
+        "status": "provided",
+        "classes": 6,
+        "coverage": "5 例",
+        "sampling": "按发布文件",
+        "temporal": "带帧号的器械尖端框",
+        "volume": [
+          {
+            "value": "13.0K",
+            "unit": "个（官方约数）",
+            "label": "器械框"
+          }
+        ],
+        "note": "",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/cholect50"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "multibypass140",
+    "name": "MultiBypass140",
+    "subtitle": "多中心工作流与术中不良事件",
+    "year": 2023,
+    "procedure": "胃旁路术",
+    "organization": "CAMMA · 多中心协作",
+    "scope": "public",
+    "videoCount": 140,
+    "description": "140 例来自法国斯特拉斯堡与瑞士伯尔尼两个中心的腹腔镜 Roux-en-Y 胃旁路手术。由两位专科外科医生标注，覆盖 12 个阶段、46 个步骤与 5 类术中不良事件。",
+    "capabilities": ["phase", "step", "event"],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 12,
+        "unit": "类"
+      },
+      {
+        "label": "手术步骤",
+        "value": 46,
+        "unit": "类"
+      },
+      {
+        "label": "不良事件",
+        "value": 5,
+        "unit": "类"
+      }
+    ],
+    "taxonomy": {
+      "event": [
+        "Bleeding",
+        "Mechanical injury",
+        "Thermal injury",
+        "Ischemic injury",
+        "Insufficient closure of anastomosis"
+      ],
+      "phase": [
+        "preparation",
+        "gastric_pouch_creation",
+        "omentum_division",
+        "gastrojejunal_anastomosis",
+        "anastomosis_test",
+        "jejunal_separation",
+        "closure_petersen_space",
+        "jejunojejunal_anastomosis",
+        "closure_mesenteric_defect",
+        "cleaning_coagulation",
+        "disassembling",
+        "other_intervention"
+      ],
+      "step": [
+        "s0_null_step",
+        "s1_cavity_exploration",
+        "s2_trocar_placement",
+        "s3_retractor_placement",
+        "s4_crura_dissection",
+        "s5_his_angle_dissection",
+        "s6_horizontal_stapling",
+        "s7_retrogastric_dissection",
+        "s8_vertical_stapling",
+        "s9_gastric_remnant_reinforcement",
+        "s10_gastric_pouch_reinforcement",
+        "s11_gastric_opening",
+        "s12_omental_lifting",
+        "s13_omental_section",
+        "s14_adhesiolysis",
+        "s15_treitz_angle_identification",
+        "s16_biliary_limb_measurement",
+        "s17_jejunum_opening",
+        "s18_gastrojejunal_stapling",
+        "s19_gastrojejunal_defect_closing",
+        "s20_mesenteric_opening",
+        "s21_jejunal_section",
+        "s22_gastric_tube_placement",
+        "s23_jejunal_clamping",
+        "s24_ink_injection",
+        "s25_visual_assessment",
+        "s26_gastrojejunal_anastomosis_reinforcement",
+        "s27_petersen_space_exposure",
+        "s28_petersen_space_closing",
+        "s29_biliary_limb_opening",
+        "s30_alimentary_limb_measurement",
+        "s31_alimentary_limb_opening",
+        "s32_jejunojejunal_stapling",
+        "s33_jejunojejunal_defect_closing",
+        "s34_jejunojejunal_anastomosis_reinforcement",
+        "s35_staple_line_reinforcement",
+        "s36_mesenteric_defect_exposure",
+        "s37_mesenteric_defect_closing",
+        "s38_anastomosis_fixation",
+        "s39_coagulation",
+        "s40_irrigation_aspiration",
+        "s41_parietal_closure",
+        "s42_trocar_removal",
+        "s43_calibration",
+        "s44_drainage_insertion",
+        "s45_specimen_retrieval"
+      ],
+      "auxiliary": ["out_of_body", "severe_index"]
+    },
+    "sampling": "官方实验使用 1 fps 图像；IAE 严重度 1–5，0 表示无 IAE",
+    "access": "按官方数据申请与使用条款获取",
+    "notes": [
+      "2023-12 发布数据集；2025-04 接入 IAE 标注。2025-09 官方修正了 IAE 病例编号与 BBP04 帧标签对齐问题。",
+      "5 类不良事件是类别数，事件条数与持续时间应从已修正的标注文件另行统计。",
+      "优先使用官方 corrected 发布包；不加载视频即可分析导出的时间序列标注。",
+      "阶段映射共有 14 个编码，其中 12 个为手术阶段，另 2 个为 out_of_body / severe_index；步骤映射 46 个编码含 s0_null_step。",
+      "2023 阶段论文与 2025 IAE 论文的采样帧总数不同；IAE 论文正文与表 2 的阳性帧口径也不一致，当前不将其当作修正版精确事件条数。"
+    ],
+    "sources": [
+      {
+        "label": "MultiBypass140 官方仓库与更新记录",
+        "url": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "label": "CAMMA 官方数据集与关联论文",
+        "url": "https://camma.unistra.fr/datasets/"
+      },
+      {
+        "label": "官方阶段映射（含辅助编码）",
+        "url": "https://github.com/CAMMA-public/MultiBypass140/blob/main/tables/phase.csv"
+      },
+      {
+        "label": "官方步骤映射",
+        "url": "https://github.com/CAMMA-public/MultiBypass140/blob/main/tables/step.csv"
+      },
+      {
+        "label": "IAE 扩展论文 · 标注时间与严重度",
+        "url": "https://arxiv.org/html/2504.16749"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#bd8960",
+    "abbr": "M140",
+    "taxonomyNotes": {
+      "phase": "官方定义 12 个手术阶段；phase.csv 还包含 out_of_body 和 severe_index 两个辅助编码，单独展示，不计入 12 类。",
+      "step": "官方映射共 46 个编码，包含 s0_null_step；空步骤保留原始语义。夹闭、吻合、缝合加固、电凝等属于步骤，不自动作为独立事件统计。",
+      "event": "5 类 IAE，严重度 1–5，0 为无事件；有起止时间。应使用 2025-09 修正版本。事件次数、阳性帧数、严重度评分数是不同统计量。"
+    },
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 12,
+        "coverage": "140 例，两个中心",
+        "sampling": "1 fps（官方基准）",
+        "temporal": "逐帧阶段 / 连续区间",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "原论文 770,701 帧，IAE 扩展论文约 782K 帧；版本不同，当前不作为修正版精确总量。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "step",
+        "status": "provided",
+        "classes": 46,
+        "coverage": "140 例，两个中心",
+        "sampling": "1 fps（官方基准）",
+        "temporal": "逐帧细粒度步骤",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "46 个编码含 null step；吻合、加固、闭合、电凝等步骤均计入词表。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "event",
+        "status": "provided",
+        "classes": 5,
+        "coverage": "140 例；2025 年 IAE 扩展",
+        "sampling": "1 fps 基准；事件有起止时间",
+        "temporal": "区间事件 + 严重度 1–5",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "原论文正文写 1,594 IAE 帧，表 2 的阳性帧计数与其不一致；事件段数也未明确，须用 corrected 标签复核。",
+        "source": "https://arxiv.org/html/2504.16749"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/MultiBypass140"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "cholec-track20",
+    "name": "CholecTrack20",
+    "subtitle": "多视角器械追踪",
+    "year": 2025,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · University of Strasbourg",
+    "scope": "public",
+    "videoCount": 20,
+    "description": "20 例胆囊切除视频，1 fps 标注约 35K 帧和 65K 器械实例；含 7 类器械、三种轨迹定义、手术阶段、8 种视觉挑战及操作者编码。出血 / 烟雾为逐帧场景状态。",
+    "capabilities": ["phase", "tool", "tracking", "box", "scene", "operator"],
+    "metrics": [
+      {
+        "label": "器械类型",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "轨迹定义",
+        "value": 3,
+        "unit": "种"
+      },
+      {
+        "label": "视觉挑战",
+        "value": 8,
+        "unit": "类"
+      },
+      {
+        "label": "操作者编码",
+        "value": 4,
+        "unit": "类"
+      },
+      {
+        "label": "采样帧（官方约数）",
+        "value": "35K",
+        "unit": "帧"
+      },
+      {
+        "label": "器械实例（官方约数）",
+        "value": "65K",
+        "unit": "个"
+      }
+    ],
+    "taxonomy": {
+      "tool": [
+        "Grasper",
+        "Bipolar",
+        "Hook",
+        "Scissors",
+        "Clipper",
+        "Irrigator",
+        "SpecimenBag"
+      ],
+      "box": [
+        "Grasper",
+        "Bipolar",
+        "Hook",
+        "Scissors",
+        "Clipper",
+        "Irrigator",
+        "SpecimenBag"
+      ],
+      "tracking": [
+        "visibility_track",
+        "intracorporeal_track",
+        "intraoperative_track"
+      ],
+      "scene": [
+        "Bleeding",
+        "Blur",
+        "Smoke",
+        "Crowded",
+        "Occluded",
+        "Reflection",
+        "Foul Lens",
+        "Trocar"
+      ],
+      "operator": ["MSLH", "MSRH", "ASRH", "NULL"]
+    },
+    "sampling": "原视频 25 fps；逐帧标注 1 fps，约 35K 帧、65K 器械实例。",
+    "access": "按官方仓库与数据使用条款获取",
+    "notes": [
+      "可研究器械可见性、体内运动和术中全生命周期轨迹。",
+      "轨迹数量、类别数及逐视频标注量未在当前目录加载；不以视频数代替轨迹数。"
+    ],
+    "sources": [
+      {
+        "label": "CholecTrack20 官方仓库 · 标签与统计",
+        "url": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "label": "CAMMA 官方数据集介绍 · 2025",
+        "url": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#9a75a9",
+    "abbr": "CT20",
+    "taxonomyNotes": {
+      "scene": "8 种视觉挑战包含出血和烟雾，是逐帧场景 / 可见性状态，不等同于独立 IAE 发作次数；阳性帧数和连续事件段数需分别统计。",
+      "tracking": "提供可见、体内、术中全生命周期三种轨迹身份，同一器械实例的三种轨迹不可相加为三倍实例数。",
+      "operator": "4 个编码含 NULL（无操作者）；不表示 4 名独立外科医生。",
+      "phase": "官方确认包含 phase identities；精确阶段编码词表与分项计数仍需发布标注文件核对。"
+    },
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": null,
+        "coverage": "20 例，随器械记录提供 phase identity",
+        "sampling": "1 fps",
+        "temporal": "逐帧阶段身份",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "官方确认存在；阶段类别数与词表尚待发布标签核对，不套用 Cholec80 编码。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "20 例",
+        "sampling": "1 fps",
+        "temporal": "逐帧器械类别",
+        "volume": [
+          {
+            "value": "35K",
+            "unit": "帧（官方约数）",
+            "label": "采样帧"
+          },
+          {
+            "value": "65K",
+            "unit": "个（官方约数）",
+            "label": "器械实例"
+          }
+        ],
+        "note": "三种轨迹是同一批器械实例的不同身份定义，不重复计数。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "tracking",
+        "status": "provided",
+        "classes": 3,
+        "coverage": "20 例",
+        "sampling": "1 fps",
+        "temporal": "跨帧轨迹身份",
+        "volume": [
+          {
+            "value": "35K",
+            "unit": "帧（官方约数）",
+            "label": "采样帧"
+          },
+          {
+            "value": "65K",
+            "unit": "个（官方约数）",
+            "label": "器械实例"
+          }
+        ],
+        "note": "三种轨迹是同一批器械实例的不同身份定义，不重复计数。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "scene",
+        "status": "provided",
+        "classes": 8,
+        "coverage": "20 例",
+        "sampling": "1 fps",
+        "temporal": "逐帧场景状态",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "出血、模糊、烟雾、拥挤、遮挡、反光、镜头污染、套管；状态阳性帧不是事件次数。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "operator",
+        "status": "provided",
+        "classes": 4,
+        "coverage": "随器械实例记录提供",
+        "sampling": "1 fps",
+        "temporal": "逐帧操作者编码",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "MSLH / MSRH / ASRH / NULL，含空操作者编码。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "box",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "20 例",
+        "sampling": "1 fps",
+        "temporal": "逐帧器械框",
+        "volume": [
+          {
+            "value": "35K",
+            "unit": "帧（官方约数）",
+            "label": "采样帧"
+          },
+          {
+            "value": "65K",
+            "unit": "个（官方约数）",
+            "label": "器械实例"
+          }
+        ],
+        "note": "三种轨迹是同一批器械实例的不同身份定义，不重复计数。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/CholecTrack20"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "autolaparo",
+    "name": "AutoLaparo",
+    "subtitle": "子宫切除术的多任务标注",
+    "year": 2022,
+    "procedure": "子宫切除术",
+    "organization": "CUHK · Prince of Wales Hospital",
+    "scope": "public",
+    "videoCount": 21,
+    "description": "21 例腹腔镜子宫切除术，总时长 1,388 分钟。提供逐帧手术阶段、腹腔镜运动预测，以及器械与关键解剖分割三个关联任务。",
+    "capabilities": ["phase", "tool", "motion", "segmentation"],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "器械类型",
+        "value": 4,
+        "unit": "类"
+      },
+      {
+        "label": "分割图像",
+        "value": 1800,
+        "unit": "帧"
+      },
+      {
+        "label": "分割标注",
+        "value": 5936,
+        "unit": "个区域"
+      },
+      {
+        "label": "镜头运动",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "运动片段",
+        "value": 300,
+        "unit": "段"
+      },
+      {
+        "label": "阶段视频时长",
+        "value": 1388,
+        "unit": "分钟"
+      }
+    ],
+    "taxonomy": {
+      "phase": [
+        "Preparation",
+        "Dividing Ligament and Peritoneum",
+        "Dividing Uterine Vessels and Ligament",
+        "Transecting the Vagina",
+        "Specimen Removal",
+        "Suturing",
+        "Washing"
+      ],
+      "tool": [
+        "Grasping forceps",
+        "LigaSure",
+        "Dissecting and grasping forceps",
+        "Electric hook"
+      ],
+      "motion": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "Zoom-in",
+        "Zoom-out",
+        "Static"
+      ],
+      "segmentation": [
+        "Uterus",
+        "Grasping forceps (manipulator)",
+        "Grasping forceps (shaft)",
+        "LigaSure (manipulator)",
+        "LigaSure (shaft)",
+        "Dissecting and grasping forceps (manipulator)",
+        "Dissecting and grasping forceps (shaft)",
+        "Electric hook (manipulator)",
+        "Electric hook (shaft)"
+      ]
+    },
+    "sampling": "视频 25 fps，阶段逐帧标注；分割来自 300 段片段的 1 fps 抽样",
+    "access": "CC BY-NC-SA 4.0 · 填写官方申请",
+    "notes": [
+      "1,800 帧为分割子集；5,936 个是标注区域总数，不是帧数。",
+      "4 类器械的操作端和杆部分别标注，另有子宫解剖类别。",
+      "Suturing 是手术阶段，不等于独立缝合动作或事件时间点。"
+    ],
+    "sources": [
+      {
+        "label": "AutoLaparo 官方项目页、标注词表与数量表",
+        "url": "https://autolaparo.github.io/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#b37e90",
+    "abbr": "AUTO",
+    "taxonomyNotes": {
+      "motion": "300 段各 10 秒，来自阶段 2–4；运动时刻设为片段第 5 秒。7 类含静止，不视为 300 次不良事件。",
+      "segmentation": "4 种器械的操作端与杆部独立标注，加上子宫，共 9 个前景标签；1,800 帧，5,936 个区域。",
+      "phase": "21 例视频每帧有阶段标签，原视频 25 fps，总时长 1,388 分钟；缝合是阶段，不是缝合事件次数。"
+    },
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "21 例完整手术",
+        "sampling": "25 fps；每帧标签",
+        "temporal": "逐帧阶段 / 连续区间",
+        "volume": [
+          {
+            "value": 1388,
+            "unit": "分钟",
+            "label": "视频时长"
+          }
+        ],
+        "note": "时长不是精确帧数，未按时长反推逐帧标注总量。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 4,
+        "coverage": "300 个选取片段的抽样帧",
+        "sampling": "每段 t=0–5 秒，1 fps",
+        "temporal": "分割对象的器械类型",
+        "volume": [
+          {
+            "value": 1800,
+            "unit": "帧",
+            "label": "抽样图像"
+          }
+        ],
+        "note": "器械类型来自空间标注；没有据此宣称覆盖全部完整视频的器械存在性。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "motion",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "阶段 2–4 中的 300 个片段",
+        "sampling": "每段 10 秒；运动时刻 t=5 秒",
+        "temporal": "片段类别 + 运动时刻",
+        "volume": [
+          {
+            "value": 300,
+            "unit": "段",
+            "label": "片段总数（官方声明）"
+          }
+        ],
+        "note": "含静止。官方正文声明共 300 段；表 2 各类别总列相加为 307，与总数及分割列不一致。逐类数量和分布待标签核对，不据该表计算比例。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "segmentation",
+        "status": "provided",
+        "classes": 9,
+        "coverage": "300 个片段",
+        "sampling": "每段 t=0–5 秒，1 fps",
+        "temporal": "采样帧的像素区域",
+        "volume": [
+          {
+            "value": 1800,
+            "unit": "帧",
+            "label": "分割图像"
+          },
+          {
+            "value": 5936,
+            "unit": "个",
+            "label": "分割区域"
+          }
+        ],
+        "note": "4 器械 × 操作端/杆部 + 子宫，9 个前景标签。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://autolaparo.github.io/"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://autolaparo.github.io/"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "endoscapes",
+    "name": "Endoscapes",
+    "subtitle": "Endoscapes2023 · 场景理解与安全关键视野",
+    "year": 2023,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · 临床协作团队",
+    "scope": "public",
+    "videoCount": 201,
+    "description": "官方 Endoscapes2023 发布包含 201 例胆囊切除术视频，提供 6 类解剖结构 / 区域与器械的分割、检测，以及 3 项安全关键视野（CVS）评估。CVS201、BBox201、Seg50 使用不同标注子集。",
+    "capabilities": ["segmentation", "box", "cvs"],
+    "metrics": [
+      {
+        "label": "分割 / 检测类别",
+        "value": 6,
+        "unit": "类"
+      },
+      {
+        "label": "CVS 评估标准",
+        "value": 3,
+        "unit": "项"
+      },
+      {
+        "label": "CVS201 标注帧",
+        "value": 11090,
+        "unit": "帧"
+      },
+      {
+        "label": "BBox201 标注帧",
+        "value": 1933,
+        "unit": "帧"
+      },
+      {
+        "label": "Seg50 标注帧",
+        "value": 493,
+        "unit": "帧"
+      },
+      {
+        "label": "Seg50 视频",
+        "value": 50,
+        "unit": "例"
+      },
+      {
+        "label": "关注区间采样帧",
+        "value": 58813,
+        "unit": "帧"
+      }
+    ],
+    "taxonomy": {
+      "segmentation": [
+        "cystic_plate",
+        "calot_triangle",
+        "cystic_artery",
+        "cystic_duct",
+        "gallbladder",
+        "tool"
+      ],
+      "box": [
+        "cystic_plate",
+        "calot_triangle",
+        "cystic_artery",
+        "cystic_duct",
+        "gallbladder",
+        "tool"
+      ],
+      "cvs": [
+        "C1: Two Structures",
+        "C2: Hepatocystic Triangle Dissection",
+        "C3: Cystic Plate"
+      ]
+    },
+    "sampling": "关注区间为解剖阶段中可评估 CVS 至胆囊管 / 胆囊动脉首次施夹前：采样图像 1 fps；CVS 每 5 秒 1 帧；检测 / 分割每 30 秒 1 帧。",
+    "access": "CC BY-NC-SA 4.0 · 官方公开发布",
+    "notes": [
+      "官方仓库与技术报告将本条公开发布称为 Endoscapes2023。当前未核实名为 Endoscapes2024 的独立官方发布，后续新增版本须分别注明来源。",
+      "CVS201：201 例、11,090 个标注帧，每帧由 3 位专家评估 3 项标准；发布 COCO 标签为专家均值，评测参考多数票，二者不可混同。",
+      "BBox201：201 例、1,933 个检测标注帧；Seg50：50 例、493 个分割标注帧，是 BBox201 的严格子集，帧数不能相加当作独立标注图像数。",
+      "6 类包含 5 类解剖结构 / 区域与 1 个统一 tool 类；不区分抓钳、电钩等细粒度器械类型。语义分割另有背景，检测 / 实例分割忽略背景；任务间类别 ID 编码须按各自文件核对。",
+      "公开 Seg50 不等于论文中使用的私有 Seg201（1,933 帧）全量分割。58,813 是关注区间 1 fps 采样帧数，不表示均有 CVS 或分割标注。",
+      "本条公开任务未提供完整手术阶段词表或出血、夹断等独立事件时间点；当前网站展示类别与统计，未载入逐帧记录、框坐标或掩膜。"
+    ],
+    "sources": [
+      {
+        "label": "Endoscapes 官方仓库 · 版本、任务与数量",
+        "url": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "label": "官方基准配置 · 6 类原始编码",
+        "url": "https://github.com/CAMMA-public/SurgLatentGraph/blob/main/configs/datasets/endoscapes/endoscapes_instance.py"
+      },
+      {
+        "label": "官方技术报告 · CVS 三项标准与子集",
+        "url": "https://arxiv.org/html/2312.12429"
+      },
+      {
+        "label": "CAMMA 官方数据集目录",
+        "url": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#508eab",
+    "abbr": "ENDO",
+    "taxonomyNotes": {
+      "segmentation": "Seg50：50 例 / 493 帧，6 个前景类别；背景不计入这 6 类。类别包含解剖结构、解剖区域和统一器械类，当前展示词表，未加载掩膜。",
+      "box": "BBox201：201 例 / 1,933 帧，与分割共用 6 类；tool 为统一器械类。这里的帧数不是框实例数，网站未加载框坐标。",
+      "cvs": "C1：仅两条结构进入胆囊；C2：肝胆三角脂肪和纤维组织清除；C3：胆囊下部从肝床分离以显露胆囊板。11,090 帧由 3 位专家评估；COCO 保存专家均值，小数反映分歧，评测采用多数票。这些是安全评估标准。"
+    },
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "segmentation",
+        "status": "provided",
+        "classes": 6,
+        "coverage": "Seg50：50 例（BBox201 子集）",
+        "sampling": "每 30 秒 1 帧",
+        "temporal": "关注区间的采样帧",
+        "volume": [
+          {
+            "value": 493,
+            "unit": "帧",
+            "label": "分割图像"
+          }
+        ],
+        "note": "公开 Seg50 不等于私有 Seg201。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "box",
+        "status": "provided",
+        "classes": 6,
+        "coverage": "BBox201：201 例",
+        "sampling": "每 30 秒 1 帧",
+        "temporal": "关注区间的采样帧",
+        "volume": [
+          {
+            "value": 1933,
+            "unit": "帧",
+            "label": "检测图像"
+          }
+        ],
+        "note": "检测图像数不是框实例数。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "cvs",
+        "status": "provided",
+        "classes": 3,
+        "coverage": "CVS201：201 例",
+        "sampling": "每 5 秒 1 帧",
+        "temporal": "帧级安全标准评估",
+        "volume": [
+          {
+            "value": 11090,
+            "unit": "帧",
+            "label": "CVS 标注图像"
+          }
+        ],
+        "note": "每帧 3 位专家评分；COCO 是均值，评测多数票；不是完整阶段识别标签。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAMMA-public/Endoscapes"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "m2cai-workflow",
+    "name": "M2CAI16 Workflow",
+    "subtitle": "手术阶段识别挑战",
+    "year": 2016,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · Strasbourg · TUM",
+    "scope": "public",
+    "videoCount": 41,
+    "description": "用于 M2CAI 2016 手术工作流挑战的 41 例腹腔镜胆囊切除术视频，由斯特拉斯堡与慕尼黑合作构建。",
+    "capabilities": ["phase"],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 8,
+        "unit": "类"
+      },
+      {
+        "label": "训练视频",
+        "value": 27,
+        "unit": "例"
+      },
+      {
+        "label": "测试视频",
+        "value": 14,
+        "unit": "例"
+      }
+    ],
+    "taxonomy": {},
+    "sampling": "详见官方挑战数据说明",
+    "access": "填写官方数据访问申请",
+    "notes": [
+      "部分视频来自 Cholec80，跨数据集评估时应去重。",
+      "测试集标注的可访问范围以官方挑战发布为准，目录未推断其条数。"
+    ],
+    "sources": [
+      {
+        "label": "M2CAI 官方挑战定义 · 8 阶段与划分",
+        "url": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "label": "CAMMA 官方 M2CAI 2016 介绍",
+        "url": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#7d9380",
+    "abbr": "M16W",
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 8,
+        "coverage": "41 例；训练 27 / 测试 14",
+        "sampling": "逐帧标签；原始采样频率待核实",
+        "temporal": "在线阶段识别",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "挑战要求时刻 t 不访问未来帧；总帧数与精确原始编码以发布文件为准。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      }
+    ],
+    "taxonomyNotes": {
+      "phase": "官方确认提供该任务；完整标签编码词表与逐类实例统计仍需取得发布标注文件后核对。请查看全部标注统计中的已核实信息。"
+    },
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "m2cai-tool",
+    "name": "M2CAI16 Tool",
+    "subtitle": "手术器械检测挑战",
+    "year": 2016,
+    "procedure": "胆囊切除术",
+    "organization": "CAMMA · University of Strasbourg",
+    "scope": "public",
+    "videoCount": 15,
+    "description": "用于 M2CAI 2016 器械检测挑战的 15 例腹腔镜胆囊切除术视频，适合研究手术器械的出现与识别。",
+    "capabilities": ["tool"],
+    "metrics": [
+      {
+        "label": "器械类型",
+        "value": 7,
+        "unit": "类"
+      },
+      {
+        "label": "训练视频",
+        "value": 10,
+        "unit": "例"
+      },
+      {
+        "label": "测试视频",
+        "value": 5,
+        "unit": "例"
+      }
+    ],
+    "taxonomy": {
+      "tool": [
+        "Grasper",
+        "Bipolar",
+        "Hook",
+        "Scissors",
+        "Clipper",
+        "Irrigator",
+        "SpecimenBag"
+      ]
+    },
+    "sampling": "详见官方挑战数据说明",
+    "access": "填写官方数据访问申请",
+    "notes": [
+      "与 Cholec80 存在视频重叠，不能把目录的视频数直接相加。",
+      "器械出现标注不代表定位框或像素掩膜，也不等同于使用器械执行了某个动作。"
+    ],
+    "sources": [
+      {
+        "label": "M2CAI 官方挑战定义 · 7 种器械存在性",
+        "url": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "label": "CAMMA 官方 M2CAI 2016 介绍",
+        "url": "https://camma.unistra.fr/datasets/"
+      }
+    ],
+    "verifiedAt": "2026-12-11",
+    "accent": "#af9263",
+    "abbr": "M16T",
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 7,
+        "coverage": "15 例；训练 10 / 测试 5",
+        "sampling": "图像级存在性；原始采样频率待核实",
+        "temporal": "器械存在性多标签",
+        "volume": [
+          {
+            "value": null,
+            "unit": "待核实",
+            "label": "标注总量"
+          }
+        ],
+        "note": "官方任务不含定位；不能当作框检测标注。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的官方发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "不表示发生次数为零；不能用相关阶段、动作或场景状态代替该任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://camma.unistra.fr/m2cai2016/index.php/program-challenge/"
+      }
+    ],
+    "domain": "腹腔镜",
+    "videoUnit": "例"
+  },
+  {
+    "id": "pmlr50",
+    "name": "PmLR50",
+    "domain": "腹腔镜",
+    "collection": "SurgMotion",
+    "procedure": "Pringle 阻断下肝切除术",
+    "videoCount": 50,
+    "videoUnit": "段",
+    "subtitle": "肝切除工作流与血流阻断效果",
+    "description": "50 例腹腔镜肝切除过程的抽样片段，围绕 Pringle 肝入血流阻断，提供阶段、阻断效果与区域框。25,037 是采样帧量，不是完整手术的全部视频帧。",
+    "organization": "PmNet · AAAI 2025",
+    "year": 2025,
+    "accent": "#967e57",
+    "abbr": "PL50",
+    "access": "CC BY-NC-ND 4.0 · 官方表单申请",
+    "taxonomy": {
+      "phase": [
+        "Preparing",
+        "Knotting",
+        "Resecting",
+        "Releasing",
+        "Postprocessing"
+      ],
+      "scene": ["valid", "invalid"],
+      "box": ["liver ischemia region"]
+    },
+    "capabilities": ["phase", "scene", "box"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 5,
+        "coverage": "50 例中的抽样片段",
+        "sampling": "结扎 / 释放 3 fps；其他阶段 0.33 fps（原论文）",
+        "temporal": "逐帧阶段 / 工作流",
+        "volume": [
+          {
+            "label": "采样标注帧",
+            "value": 25037,
+            "unit": "帧"
+          }
+        ],
+        "note": "原论文 5 阶段 Preparing / Knotting / Resecting / Releasing / Postprocessing。非均匀双采样率；脚本 fps=1 不等于所有原始帧均间隔 1 秒。25,037 为采样帧数，不是阶段发生次数。",
+        "source": "https://arxiv.org/html/2408.10538v1"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "scene",
+        "status": "provided",
+        "classes": 2,
+        "coverage": "50 例选取片段；阻断有效 / 无效二分类",
+        "sampling": "结扎 / 释放 3 fps；其他阶段 0.33 fps（原论文）",
+        "temporal": "逐帧 blocking_gt；肝脏缺血 / 阻断效果状态",
+        "volume": [
+          {
+            "label": "对应采样帧",
+            "value": 25037,
+            "unit": "帧"
+          },
+          {
+            "label": "各状态阳性帧",
+            "value": null,
+            "unit": "帧"
+          },
+          {
+            "label": "无效阻断病例",
+            "value": 6,
+            "unit": "例（原论文）"
+          }
+        ],
+        "note": "原论文为 valid / invalid 二分类，50 例中 6 例无效阻断；这是病例级覆盖数，不是事件次数。评测只针对 Knotting 阶段，非整例每秒状态。",
+        "source": "https://arxiv.org/html/2408.10538v1"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "box",
+        "status": "provided",
+        "classes": 1,
+        "coverage": "bbox_annotations；每个采样帧对应区域坐标",
+        "sampling": "结扎 / 释放 3 fps；其他阶段 0.33 fps（原论文）",
+        "temporal": "帧对应空间区域框",
+        "volume": [
+          {
+            "label": "对应采样帧",
+            "value": 25037,
+            "unit": "帧"
+          },
+          {
+            "label": "框实例精确总数",
+            "value": null,
+            "unit": "个"
+          }
+        ],
+        "note": "原论文明确为肝脏缺血变化区域框，辅助阻断效果检测；不是器械检测框。框实例总数仍待原始标签核对。",
+        "source": "https://arxiv.org/html/2408.10538v1"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/RascalGdd/PmNet"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 5,
+        "unit": "类"
+      },
+      {
+        "label": "阻断效果",
+        "value": 2,
+        "unit": "类"
+      },
+      {
+        "label": "采样帧",
+        "value": 25037,
+        "unit": "帧"
+      }
+    ],
+    "sampling": "结扎 / 释放 3 fps，其余阶段 0.33 fps（原始双采样率）；脚本 fps=1 不是原始物理时标",
+    "notes": [
+      "论文与官方仓库确认 25,037 采样帧 / 50 例；不是 50 例全手术时长统计。",
+      "三种任务共享采样帧，不能将 25,037 × 3 当作独立图像量。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。",
+      "原论文采用结扎 / 释放 3 fps、其余 0.33 fps 的双采样率；生成脚本统一写入 fps=1，不能用该字段将所有帧恢复为真实秒。"
+    ],
+    "sources": [
+      {
+        "label": "PmNet 官方发布与标注结构",
+        "url": "https://github.com/RascalGdd/PmNet"
+      },
+      {
+        "label": "原论文采样率、二分类与缺血区域说明",
+        "url": "https://arxiv.org/html/2408.10538v1"
+      },
+      {
+        "label": "AAAI 2025 数据集论文",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32332"
+      },
+      {
+        "label": "官方标签生成脚本",
+        "url": "https://github.com/RascalGdd/PmNet/blob/main/datasets/data_preprosses/generate_labels_pmlr.py"
+      },
+      {
+        "label": "SurgMotion 阶段映射",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/data_process/pmlr50_prepare.py"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "phase": "原论文 5 阶段 Preparing / Knotting / Resecting / Releasing / Postprocessing。非均匀双采样率；脚本 fps=1 不等于所有原始帧均间隔 1 秒。25,037 为采样帧数，不是阶段发生次数。",
+      "scene": "原论文为 valid / invalid 二分类，50 例中 6 例无效阻断；这是病例级覆盖数，不是事件次数。评测只针对 Knotting 阶段，非整例每秒状态。",
+      "box": "原论文明确为肝脏缺血变化区域框，辅助阻断效果检测；不是器械检测框。框实例总数仍待原始标签核对。"
+    }
+  },
+  {
+    "id": "pitvis",
+    "name": "PitVis-2023",
+    "domain": "神经内镜",
+    "collection": "SurgMotion",
+    "procedure": "经鼻内镜垂体手术",
+    "videoCount": 25,
+    "videoUnit": "例",
+    "subtitle": "逐秒步骤与器械识别",
+    "description": "25 例公开训练手术，提供逐秒步骤和双器械字段；挑战另有 8 例私有测试，不纳入公开视频数。",
+    "organization": "UCL WEISS · NHNN",
+    "year": 2023,
+    "accent": "#7c83ae",
+    "abbr": "PIT",
+    "access": "官方数据 DOI / Synapse · 按发布条款申请",
+    "taxonomy": {
+      "step": [
+        "nasal corridor creation",
+        "anterior sphenoidotomy",
+        "septum displacement",
+        "sphenoid sinus clearance",
+        "sellotomy",
+        "durotomy",
+        "tumour excision",
+        "haemostasis",
+        "synthetic_graft_placement",
+        "fat graft placement",
+        "gasket seal construct",
+        "dural sealant",
+        "nasal packing",
+        "debris clearance"
+      ]
+    },
+    "capabilities": ["step", "tool"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "step",
+        "status": "provided",
+        "classes": 14,
+        "coverage": "25 例公开训练视频；不含 8 例私有测试",
+        "sampling": "1 fps；发布视频 24 fps",
+        "temporal": "每秒步骤 / 步骤转换",
+        "volume": [
+          {
+            "label": "公开视频",
+            "value": 25,
+            "unit": "例"
+          },
+          {
+            "label": "步骤区间精确总数",
+            "value": null,
+            "unit": "段"
+          }
+        ],
+        "note": "完整词表 14 步骤；挑战评测及 SurgMotion 排除 11（gasket seal construct）、13（nasal packing）和体外 -1，得到 12 类。止血是可反复出现的步骤，不直接计作不良事件。",
+        "source": "https://arxiv.org/html/2409.01184v1"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 19,
+        "coverage": "25 例；每秒最多 2 个器械字段",
+        "sampling": "1 fps",
+        "temporal": "逐秒多标签器械存在性",
+        "volume": [
+          {
+            "label": "器械阳性帧 / 实例",
+            "value": null,
+            "unit": "待核实"
+          }
+        ],
+        "note": "19 个识别类别包含 18 种器械及 no instrument（0）；-1 为体外、-2 为第二器械空缺，不是器械类别。完整原始名称待映射表核对。",
+        "source": "https://arxiv.org/html/2409.01184v1"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/dreets/pitvis"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "手术步骤",
+        "value": 14,
+        "unit": "类"
+      },
+      {
+        "label": "器械类型",
+        "value": 19,
+        "unit": "类"
+      }
+    ],
+    "sampling": "逐秒标注；发布视频 24 fps",
+    "notes": [
+      "公开规模是 25 例，不能与 8 例私有测试合并成 33 例公开数据。",
+      "官方建议的训练 / 验证划分与 SurgMotion 的划分不同，网站不混用。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。"
+    ],
+    "sources": [
+      {
+        "label": "官方挑战仓库",
+        "url": "https://github.com/dreets/pitvis"
+      },
+      {
+        "label": "挑战论文与数据口径",
+        "url": "https://arxiv.org/html/2409.01184v1"
+      },
+      {
+        "label": "公开数据 DOI",
+        "url": "https://doi.org/10.5522/04/26531686"
+      },
+      {
+        "label": "官方步骤评测排除规则",
+        "url": "https://github.com/dreets/pitvis/blob/trunk/helper_scripts/evaluation_steps.py"
+      },
+      {
+        "label": "SurgMotion 步骤名称",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/data_process/pitvis_prepare.py"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "step": "完整词表 14 步骤；挑战评测及 SurgMotion 排除 11（gasket seal construct）、13（nasal packing）和体外 -1，得到 12 类。止血是可反复出现的步骤，不直接计作不良事件。",
+      "tool": "19 个识别类别包含 18 种器械及 no instrument（0）；-1 为体外、-2 为第二器械空缺，不是器械类别。完整原始名称待映射表核对。"
+    }
+  },
+  {
+    "id": "egosurgery",
+    "name": "EgoSurgery",
+    "domain": "开放手术",
+    "collection": "SurgMotion",
+    "procedure": "多术式开放手术（第一视角）",
+    "videoCount": 21,
+    "videoUnit": "例",
+    "subtitle": "第一视角阶段、眼动与器械 / 手检测",
+    "description": "EgoSurgery-Phase 含 21 例、10 种开放术式、9 阶段及眼动；EgoSurgery-Tool 是器械与手框扩展子集，各任务按自己的覆盖范围统计。",
+    "organization": "Keio University",
+    "year": 2024,
+    "accent": "#b57f87",
+    "abbr": "EGO",
+    "access": "CC BY-NC-SA 4.0 · 官方表单申请",
+    "taxonomy": {
+      "phase": [
+        "disinfection",
+        "design",
+        "anesthesia",
+        "incision",
+        "dissection",
+        "hemostasis",
+        "irrigation",
+        "closure",
+        "dressing"
+      ]
+    },
+    "capabilities": ["phase", "gaze", "tool", "box"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 9,
+        "coverage": "Phase：21 例 / 10 种开放术式",
+        "sampling": "公开预处理 0.5 fps；录制 25 fps",
+        "temporal": "逐帧阶段；去标识后保留帧",
+        "volume": [
+          {
+            "label": "公开处理后时长",
+            "value": 15,
+            "unit": "小时（论文约数）"
+          },
+          {
+            "label": "标注帧精确总数",
+            "value": null,
+            "unit": "帧"
+          }
+        ],
+        "note": "9 阶段含止血与闭合；论文为 0.5 fps 去标识帧，不能把 SurgMotion 的 1 fps 管线或 10.55 小时预训练用量当作原始全量统计。",
+        "source": "https://arxiv.org/html/2405.19644v1"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "tool",
+        "status": "provided",
+        "classes": 15,
+        "coverage": "EgoSurgery-Tool 扩展子集",
+        "sampling": "检测图像；与 Phase 的逐帧覆盖不等同",
+        "temporal": "器械类别 / 图像级实例",
+        "volume": [
+          {
+            "label": "器械框",
+            "value": "49K+",
+            "unit": "个（论文下界）"
+          }
+        ],
+        "note": "原论文确认 15 种器械及超过 49K 器械框；完整器械名和子集图像数待公开映射核对。",
+        "source": "https://arxiv.org/abs/2406.03095"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "box",
+        "status": "provided",
+        "classes": null,
+        "coverage": "EgoSurgery-Tool：器械与手框",
+        "sampling": "检测图像；精确采样频率待核实",
+        "temporal": "图像空间框；来源视频可关联时间",
+        "volume": [
+          {
+            "label": "器械框",
+            "value": "49K+",
+            "unit": "个（论文下界）"
+          },
+          {
+            "label": "手框",
+            "value": "46K+",
+            "unit": "个（论文下界）"
+          }
+        ],
+        "note": "器械框与手框分别统计；手的类别编码、子集视频数和图像数待核实，不把 15 种器械类别误当作所有框类别数。",
+        "source": "https://arxiv.org/abs/2406.03095"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "kind": "gaze",
+        "status": "provided",
+        "classes": null,
+        "coverage": "Phase 发布提供眼动；有效样本覆盖待核实",
+        "sampling": "与第一视角视频对应；精确采样率待核实",
+        "temporal": "注视点 / 注视热图；连续信号",
+        "volume": [
+          {
+            "label": "有效眼动点数",
+            "value": null,
+            "unit": "点"
+          }
+        ],
+        "note": "提供眼动信号，属于时间同步连续数据，不是离散类别，也不代表手术事件。",
+        "source": "https://arxiv.org/html/2405.19644v1",
+        "classDescription": "连续信号 · 不设类别数"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/Fujiry0/EgoSurgery"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 9,
+        "unit": "类"
+      },
+      {
+        "label": "器械类型",
+        "value": 15,
+        "unit": "类"
+      }
+    ],
+    "sampling": "Phase 0.5 fps；原录制 25 fps；Tool 子集单独核对",
+    "notes": [
+      "Phase 与 Tool 分别保存统计口径，15 小时和 21 例不能自动套用于 Tool 的全部标注覆盖。",
+      "去标识处理删除部分画面，不能从小时数估算精确帧数或复原原视频时间轴。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。"
+    ],
+    "sources": [
+      {
+        "label": "EgoSurgery 官方发布",
+        "url": "https://github.com/Fujiry0/EgoSurgery"
+      },
+      {
+        "label": "Phase 原始论文",
+        "url": "https://arxiv.org/html/2405.19644v1"
+      },
+      {
+        "label": "Tool 扩展论文",
+        "url": "https://arxiv.org/abs/2406.03095"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "phase": "9 阶段含止血与闭合；论文为 0.5 fps 去标识帧，不能把 SurgMotion 的 1 fps 管线或 10.55 小时预训练用量当作原始全量统计。",
+      "gaze": "提供眼动信号，属于时间同步连续数据，不是离散类别，也不代表手术事件。",
+      "tool": "原论文确认 15 种器械及超过 49K 器械框；完整器械名和子集图像数待公开映射核对。",
+      "box": "器械框与手框分别统计；手的类别编码、子集视频数和图像数待核实，不把 15 种器械类别误当作所有框类别数。"
+    }
+  },
+  {
+    "id": "ophnet2024",
+    "name": "OphNet2024",
+    "domain": "眼科显微手术",
+    "collection": "SurgMotion",
+    "procedure": "多术式眼科手术",
+    "videoCount": 1969,
+    "videoUnit": "例",
+    "subtitle": "分层术式、阶段与操作时间边界",
+    "description": "以官方 OphNet2024 发布为准：1,969 例术式标签，743 例有时间边界；原始阶段 96 类、操作 232 类。挑战映射与早期论文版本单独说明。",
+    "organization": "OphNet · ECCV 2024 / OphNet2024 release",
+    "year": 2024,
+    "accent": "#6c9ca9",
+    "abbr": "OPH",
+    "access": "官方 Hugging Face OphNet2024 · 以数据卡条款为准",
+    "taxonomy": {
+      "phase": [
+        "Viscoelastic Injection",
+        "Nuclear Management (for cataract surgery)",
+        "Step Interval",
+        "Non-functional Segment",
+        "Intraocular Lens Implantation",
+        "Incision Closure",
+        "Corneal Incision Creation",
+        "Capsulorhexis",
+        "Cortex Aspiration",
+        "Recipient Corneal Bed Preparation",
+        "Anterior Chamber Injection/Washing",
+        "Viscoelastic Aspiration",
+        "Capsular Membrane Staining",
+        "Corneal Graft Suturing",
+        "Viscoelastic Application on Cornea",
+        "Corneal-Scleral Tunnel Creation",
+        "Swab Wiping",
+        "Conjunctival Incision Creation",
+        "Anterior Chamber Gas Injection",
+        "Ocular Surface Irrigation",
+        "Surgical Marking",
+        "Subconjunctival Drug Injection",
+        "Donor Corneal Graft Preparation",
+        "Scleral Hemostasis",
+        "Corneal Interlamellar Injection",
+        "Drainage Tube Implantation",
+        "Use of Iris Expander",
+        "Drainage Device Preparation",
+        "Scleral Flap Creation",
+        "Anterior Chamber Washing",
+        "Suspension Suture",
+        "Drainage Device Implantation",
+        "Intraoperative Gonioscopy Application",
+        "Corneal Measurement",
+        "Scleral Flap Suturing",
+        "Scleral Tunnel Creation",
+        "Placement of Bandage Contact Lens",
+        "Peripheral Iridectomy",
+        "Anterior Chamber Drainage Device Implantation",
+        "Antimetabolite Application",
+        "Scleral Support Ring Manipulation",
+        "Deep Sclerectomy",
+        "Anterior Vitrectomy",
+        "Placement of Eyelid Speculum",
+        "Hooking of Extraocular Muscle",
+        "Observation of Corneal Astigmatism",
+        "Pupil Dilation",
+        "Iris Prolapse Management",
+        "Measurement on the Scleral",
+        "Goniotomy",
+        "Trabeculectomy",
+        "Instrument Fabrication",
+        "Capsular Tension Ring Implantation",
+        "Femtosecond Laser-Assisted Corneal Transplantation",
+        "Removal of Pupillary/Iris Fibrosis Membrane",
+        "Allograft/Biological Tissue Trimming",
+        "Corneal Suture Removal",
+        "Iris Synechiae Separation",
+        "Placement of Sponge on Cornea",
+        "Femtosecond Laser-Assisted Cataract Surgery",
+        "Astigmatism Axis Gauge",
+        "Microcatheter Insertion into Trabecular Meshwork",
+        "Sub-Iris Exploration",
+        "Artificial Cornea Manipulaiton",
+        "Scleral Puncture/Incision",
+        "Astigmatic Keratotomy",
+        "Scleral Fixation of Intraocular Lens",
+        "Removal of Fascia Tissue",
+        "Canthotomy",
+        "Removal of Lens Fibrotic Membrane",
+        "Amniotic Membrane Transplantation",
+        "Pupilloplasty",
+        "Anterior Chamber Irrigation",
+        "Sub-Tenon Injection",
+        "Sclerectomy",
+        "Corneal Interlamellar Irrigation",
+        "Cyclophotocoagulation",
+        "Drainage Device Adjustment",
+        "Schlemm's Canal Inner Wall Removal",
+        "Scleral Flap Incision Inspection",
+        "Lens Extraction",
+        "Anterior Chamber Vitreous Cleaning",
+        "Intraocular Lens Removal",
+        "Pterygium Excision",
+        "Scleral Suture",
+        "Drainage Tube Removal",
+        "Suture Trimming",
+        "Conjunctival Vessel Examination",
+        "Special Puncture Knife Traversing the Anterior Chamber",
+        "Removal of Object from Anterior Chamber",
+        "Anterior Chamber Inspection",
+        "Iris Repositioning",
+        "Suprachoroidal Space Separation",
+        "Scleral Flap Embedding in the Suprachoroidal Space",
+        "Vitreoretinal Surgery",
+        "Conjunctival Trimming"
+      ]
+    },
+    "capabilities": ["phase", "step", "procedure"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "provided",
+        "classes": 96,
+        "coverage": "743 例带时间边界视频（1,969 例中的子集）",
+        "sampling": "CSV start / end 秒；非固定帧率标签",
+        "temporal": "分层时间区间；原始 operation 行附阶段 ID",
+        "volume": [
+          {
+            "label": "原始阶段 / 操作联合区间",
+            "value": 17508,
+            "unit": "条"
+          },
+          {
+            "label": "挑战合并后的阶段区间",
+            "value": 14674,
+            "unit": "段"
+          }
+        ],
+        "note": "从官方 CSV 统计原始 phase_id 共 96 个；17,508 是联合区间行数，不是去重阶段次数。挑战 rare 类归入 Others 后 52 类、14,674 阶段段；词表名称取自 SurgMotion 的原始 96 类映射。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_loca_all.csv"
+      },
+      {
+        "kind": "step",
+        "status": "provided",
+        "classes": 232,
+        "coverage": "743 例时间边界子集",
+        "sampling": "CSV start / end 秒",
+        "temporal": "细粒度 operation 时间定位",
+        "volume": [
+          {
+            "label": "原始操作区间",
+            "value": 17508,
+            "unit": "段"
+          }
+        ],
+        "note": "原始 operation_id 实测 232 类（0–231）；挑战版把稀有类别并入 Others（ID 106），不能套用早期论文的 150 类或把操作当成三元组。完整名称待官方中英映射表核对。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_loca_all.csv"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "kind": "procedure",
+        "status": "provided",
+        "classes": 78,
+        "coverage": "全部 1,969 例；多标签术式",
+        "sampling": "整例视频级，无独立事件时间",
+        "temporal": "视频级 surgery 标签集合",
+        "volume": [
+          {
+            "label": "术式标注视频",
+            "value": 1969,
+            "unit": "例"
+          }
+        ],
+        "note": "解析 surgery.csv 逗号分隔的术式 ID，实际出现 78 个不同 ID（0–79 中有缺号）；348 种标签组合不是 348 个术式类别。早期项目页的 2,278 例 / 66 术式不套用于本发布。",
+        "source": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_surgery.csv"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "手术阶段",
+        "value": 96,
+        "unit": "类"
+      },
+      {
+        "label": "手术步骤",
+        "value": 232,
+        "unit": "类"
+      },
+      {
+        "label": "术式分类",
+        "value": 78,
+        "unit": "类"
+      }
+    ],
+    "sampling": "术式为视频级；阶段 / 操作为秒级起止区间",
+    "notes": [
+      "原始发布与 challenge 映射分开描述；不把 SurgMotion 统一 Phase_GT 字段视作所有任务的原始语义。",
+      "14,674 是挑战合并后的阶段片段，17,508 是操作片段；它们都来自 743 例，不是新增病例。",
+      "17,508 行原始联合区间与 14,674 段挑战阶段不可直接相加为独立标签或视频总量。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。"
+    ],
+    "sources": [
+      {
+        "label": "OphNet2024 官方发布说明",
+        "url": "https://github.com/minghu0830/OphNet-benchmark"
+      },
+      {
+        "label": "原始时间边界 CSV",
+        "url": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_loca_all.csv"
+      },
+      {
+        "label": "挑战合并阶段 CSV",
+        "url": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_loca_challenge_phase.csv"
+      },
+      {
+        "label": "全量术式 CSV",
+        "url": "https://github.com/minghu0830/OphNet-benchmark/blob/main/annotation/OphNet2024_surgery.csv"
+      },
+      {
+        "label": "SurgMotion 96 类阶段名称",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/data_process/ophnet_prepare.py"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "phase": "从官方 CSV 统计原始 phase_id 共 96 个；17,508 是联合区间行数，不是去重阶段次数。挑战 rare 类归入 Others 后 52 类、14,674 阶段段；词表名称取自 SurgMotion 的原始 96 类映射。",
+      "step": "原始 operation_id 实测 232 类（0–231）；挑战版把稀有类别并入 Others（ID 106），不能套用早期论文的 150 类或把操作当成三元组。完整名称待官方中英映射表核对。",
+      "procedure": "解析 surgery.csv 逗号分隔的术式 ID，实际出现 78 个不同 ID（0–79 中有缺号）；348 种标签组合不是 348 个术式类别。早期项目页的 2,278 例 / 66 术式不套用于本发布。"
+    }
+  },
+  {
+    "id": "surgicalactions160",
+    "name": "SurgicalActions160",
+    "domain": "腹腔镜",
+    "collection": "SurgMotion",
+    "procedure": "多术式腹腔镜动作短片",
+    "videoCount": null,
+    "videoUnit": "段",
+    "subtitle": "动作短片识别基准",
+    "description": "SurgMotion 支持的 16 类动作识别基准。每段短片以动作类别标注，不能解释为 160 例完整手术或连续手术阶段。",
+    "organization": "SurgicalActions160 · SurgMotion benchmark",
+    "year": null,
+    "accent": "#ae8c69",
+    "abbr": "SA160",
+    "access": "SurgMotion 给出预处理与配置；原始发布入口 / 条款待核实",
+    "taxonomy": {},
+    "capabilities": ["activity"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "activity",
+        "status": "provided",
+        "classes": 16,
+        "coverage": "动作分类短片；原始完整清单待核实",
+        "sampling": "片段级类别；SurgMotion 抽帧参数可配置",
+        "temporal": "短片整体动作，不是阶段或 IAE 事件",
+        "volume": [
+          {
+            "label": "原始短片总数",
+            "value": null,
+            "unit": "段"
+          },
+          {
+            "label": "逐类实例计数",
+            "value": null,
+            "unit": "段"
+          }
+        ],
+        "note": "16 类由 SurgMotion num_classes=16 配置核对；类别名从本地目录排序产生，公开仓库未列出完整原始词表，本站不猜测编码。README 的 Phase_GT 是通用字段，不据此计入手术阶段任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "动作识别",
+        "value": 16,
+        "unit": "类"
+      }
+    ],
+    "sampling": "片段类别；抽帧参数不代表原始标注频率",
+    "notes": [
+      "160 为此基准的命名规模，原始全量视频清单与发布入口仍待核实；不表示已在本站载入 160 段。",
+      "只据 SurgMotion 支持表、动作预处理与 num_classes 设置收录，原始来源核实程度低于其他新增数据集。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。"
+    ],
+    "sources": [
+      {
+        "label": "SurgMotion 动作基准配置",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/configs/foundation_model_probing/surgmotion/Surgical-Action-160/surgmotion_vitl_64f_surgical-action-160.yaml"
+      },
+      {
+        "label": "动作短片预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/data_process/surgicalactions160_prepare.py"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "activity": "16 类由 SurgMotion num_classes=16 配置核对；类别名从本地目录排序产生，公开仓库未列出完整原始词表，本站不猜测编码。README 的 Phase_GT 是通用字段，不据此计入手术阶段任务。"
+    },
+    "sourceStatus": "original_pending"
+  },
+  {
+    "id": "polypdiag",
+    "name": "PolypDiag",
+    "domain": "消化内镜",
+    "collection": "SurgMotion",
+    "procedure": "结肠镜息肉检查",
+    "videoCount": 253,
+    "videoUnit": "段",
+    "subtitle": "视频级弱监督与帧级息肉判别",
+    "description": "由 Hyper-Kvasir、LDPolypVideo 汇集的结肠镜视频基准：163 段训练视频有视频级标签，90 段测试视频有帧级标签，区分无息肉与有息肉画面。",
+    "organization": "Weakly Supervised Polyp Frame Detection · MICCAI 2022",
+    "year": 2022,
+    "accent": "#6b9b80",
+    "abbr": "PD",
+    "access": "原作者仓库 / Endo-FM 预处理；遵循上游数据条款",
+    "taxonomy": {
+      "diagnosis": ["normal", "abnormal"]
+    },
+    "capabilities": ["diagnosis"],
+    "annotationTasks": [
+      {
+        "kind": "phase",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "step",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "action",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "event",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "tool",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "tracking",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "scene",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "motion",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "operator",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "segmentation",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "box",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "cvs",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "activity",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "diagnosis",
+        "status": "provided",
+        "classes": 2,
+        "coverage": "163 训练段 + 90 测试段；并非 253 独立患者",
+        "sampling": "训练视频级；测试帧级；原始帧率待核实",
+        "temporal": "无息肉 / 有息肉二分类；测试标签定位阳性帧",
+        "volume": [
+          {
+            "label": "训练视频标签",
+            "value": 163,
+            "unit": "段"
+          },
+          {
+            "label": "帧级标注测试视频",
+            "value": 90,
+            "unit": "段"
+          },
+          {
+            "label": "全数据帧量",
+            "value": "1M+",
+            "unit": "帧（论文下界，非全量训练帧标签）"
+          },
+          {
+            "label": "阳性帧精确总数",
+            "value": null,
+            "unit": "帧"
+          }
+        ],
+        "note": "训练 61 正常 + 102 异常，测试 30 正常 + 60 异常。训练视频级阳性标签不意味着每帧有息肉；不据此推断手术阶段、病理亚型、息肉框或 IAE 事件次数。",
+        "source": "https://arxiv.org/html/2203.12121"
+      },
+      {
+        "kind": "gaze",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "kind": "procedure",
+        "status": "not_listed",
+        "classes": null,
+        "coverage": "所核对的公开发布未列出此任务",
+        "sampling": "不适用",
+        "temporal": "不适用",
+        "volume": [],
+        "note": "未列出不代表临床发生次数为零；不从相似标签推断另一种任务。",
+        "source": "https://github.com/tianyu0207/weakly-polyp"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "诊断类别",
+        "value": 2,
+        "unit": "类"
+      }
+    ],
+    "sampling": "训练视频级标签；测试帧级二分类",
+    "notes": [
+      "PolypDiag 为后续模型使用的基准名；原始论文 / 仓库称弱监督息肉帧检测，来源关系由 Endo-FM 官方下游列表核对。",
+      "与 Hyper-Kvasir 和 LDPolypVideo 存在数据来源重叠，不能求和为独立患者数。",
+      "SurgMotion README 的 Supported Datasets 中直接列出本数据集。仅收录公开资料，不加载视频。"
+    ],
+    "sources": [
+      {
+        "label": "原作者数据发布",
+        "url": "https://github.com/tianyu0207/weakly-polyp"
+      },
+      {
+        "label": "MICCAI 2022 原始论文",
+        "url": "https://arxiv.org/html/2203.12121"
+      },
+      {
+        "label": "Endo-FM PolypDiag 来源对应",
+        "url": "https://github.com/med-air/Endo-FM#datasets"
+      },
+      {
+        "label": "SurgMotion 二分类映射",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion/blob/main/data_process/polypdiag_prepare.py"
+      },
+      {
+        "label": "SurgMotion 支持列表与预处理",
+        "url": "https://github.com/CAIR-HKISI/SurgMotion#supported-datasets"
+      }
+    ],
+    "scope": "public",
+    "verifiedAt": "2026-12-11",
+    "taxonomyNotes": {
+      "diagnosis": "训练 61 正常 + 102 异常，测试 30 正常 + 60 异常。训练视频级阳性标签不意味着每帧有息肉；不据此推断手术阶段、病理亚型、息肉框或 IAE 事件次数。"
+    }
+  }
+]

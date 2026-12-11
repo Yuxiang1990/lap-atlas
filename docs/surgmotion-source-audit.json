@@ -1,0 +1,36 @@
+{
+  "oph-all": {
+    "sha256": "66a49dff7874b04f78301981711e44df87b39025819111adedfcef56bffbc169",
+    "rows": 17508,
+    "columnDistinctCounts": {
+      "video_id": 743,
+      "start": 12893,
+      "end": 13486,
+      "split": 3,
+      "surgery_id": 28,
+      "phase_id": 96,
+      "operation_id": 232
+    }
+  },
+  "oph-phase": {
+    "sha256": "e9011e05446f92d79034f95518a7a1db275b0dbd339355bf40d9e3a4340c0b64",
+    "rows": 14674,
+    "columnDistinctCounts": {
+      "video_id": 743,
+      "start": 11088,
+      "end": 11692,
+      "split": 3,
+      "surgery_id": 27,
+      "phase_id": 52
+    }
+  },
+  "oph-surgery": {
+    "sha256": "d8a876f0bb7d59b36e8067f814458ae435e7c432c96ae6e8777879490dcfaf40",
+    "rows": 1969,
+    "columnDistinctCounts": {
+      "video_id": 1969,
+      "surgery": 348
+    }
+  },
+  "description": "2026-12-11：官方 OphNet2024 轻量 CSV 聚合；不包含病例时间记录或媒体。术式列为多标签，须逐 ID 拆分。"
+}

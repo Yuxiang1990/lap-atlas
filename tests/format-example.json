@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": {
+    "id": "format-example",
+    "name": "格式验证样例（非真实数据）",
+    "procedure": "格式验证",
+    "description": "仅用于导入与时间轴验证；全部时间和名称均为合成样例，不属于公开手术数据集。"
+  },
+  "sequences": [
+    {
+      "id": "sample-001",
+      "title": "格式验证 · 合成时间序列",
+      "duration": 120,
+      "precision": "1 秒（合成）",
+      "annotations": [
+        { "kind": "phase", "label": "示例阶段 A", "start": 5, "end": 60 },
+        {
+          "kind": "phase",
+          "label": "示例阶段 B（重叠）",
+          "start": 50,
+          "end": 90
+        },
+        { "kind": "tool", "label": "示例器械采样点", "start": 18, "end": null },
+        {
+          "kind": "event",
+          "label": "示例事件点",
+          "start": 35,
+          "end": null,
+          "description": "此时间仅用于验证"
+        },
+        { "kind": "event", "label": "示例事件区间", "start": 65, "end": 75 }
+      ]
+    }
+  ]
+}

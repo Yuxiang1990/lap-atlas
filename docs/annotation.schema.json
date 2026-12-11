@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LapAtlas lightweight annotation format",
+  "type": "object",
+  "required": ["schemaVersion", "dataset", "sequences"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "dataset": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "procedure": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "sequences": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": ["id", "duration"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-zA-Z0-9_-]{1,100}$" },
+          "title": { "type": "string", "maxLength": 300 },
+          "duration": { "type": "number", "exclusiveMinimum": 0 },
+          "precision": { "type": "string", "maxLength": 300 },
+          "annotations": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "required": ["kind", "label", "start"],
+              "properties": {
+                "kind": {
+                  "enum": ["phase", "tool", "event", "action", "review"]
+                },
+                "label": { "type": "string", "minLength": 1, "maxLength": 300 },
+                "start": { "type": "number", "minimum": 0 },
+                "end": { "type": ["number", "null"], "minimum": 0 },
+                "description": { "type": "string", "maxLength": 5000 }
+              },
+              "allOf": [
+                {
+                  "if": { "properties": { "kind": { "const": "phase" } } },
+                  "then": {
+                    "required": ["end"],
+                    "properties": { "end": { "type": "number" } }
+                  }
+                }
+              ],
+              "description": "Server also checks finite numbers, start <= duration, start <= end <= duration; phase requires start < end."
+            }
+          }
+        }
+      }
+    }
+  },
+  "description": "No video or media fields are read. Server enforces unique sequence ids and rejects duplicates without overwriting."
+}

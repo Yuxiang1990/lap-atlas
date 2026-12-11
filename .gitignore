@@ -1,0 +1,12 @@
+node_modules/
+dist/
+storage/*
+!storage/.gitkeep
+__pycache__/
+*.py[cod]
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
